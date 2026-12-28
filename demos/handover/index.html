@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Przekazanie strony (demo)</title>
+<link rel="preload" href="assets/figtree-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="start.css">
+<meta name="theme-color" content="#080c16">
+</head>
+<body>
+<a class="vh" href="#main">Przejdź do treści</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><b>Twoja Firma</b><span>przekazanie strony, demo</span></a>
+    <nav class="nav" aria-label="Sekcje">
+      <a href="#gotowe">Gotowe</a>
+      <a href="#start">Do startu</a>
+      <a href="#fakty">Fakty</a>
+      <a href="#warunki">Warunki</a>
+      <a href="#wyslij">Odpowiedzi</a>
+    </nav>
+    
+  </div>
+</header>
+
+
+<main id="main">
+<section class="hero h-hero" id="top">
+  <div class="wrap">
+    <h1>Nowa strona <em>Twojej firmy</em></h1>
+    <p class="lead">Nowa strona jest gotowa na komputer, tablet i telefon. Poniżej znajdziesz, co jest gotowe, a dalej trzy rzeczy, których potrzebujemy od Was do startu.</p>
+
+      </div>
+</section>
+
+
+
+<section class="sec" id="gotowe" aria-labelledby="g-h">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="g-h">Co już jest gotowe</h2></div><p>Strona jest przygotowana pod SEO, a wygląd możemy publikować choćby dziś.</p></div>
+    <ul class="rdy">
+      <li><b>Projekt</b><span>Wszystkie podstrony, z osobnym układem na telefon i tablet.</span></li>
+      <li><b>Teksty</b><span>Strona główna, oferta i reszta podstron. Do tego wpisy przeniesione z bloga.</span></li>
+      <li><b>Układ</b><span>Sekcja po sekcji prowadzi klienta do zapytania.</span></li>
+      <li><b>Mapa strony</b><span>Pokazuje, jak podstrony łączą się ze sobą.</span></li>
+      <li><b>Przekierowania</b><span>Kto wejdzie na stary adres podstrony, trafi na nowy.</span></li>
+      <li><b>Panel</b><span>Do edycji treści. Dostaniecie go razem ze stroną.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="start" aria-labelledby="start-h">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="start-h">Potrzebujemy od Was jeszcze trzech rzeczy</h2></div><p>Przy faktach wystarczy poklikać „Tak” albo „Nie”, a przy warunkach handlowych odpisać w paru słowach.</p></div>
+    <div class="three">
+      <article class="ck">
+        <h3>Dostępy</h3>
+        <p>Jak tylko je dostaniemy, podłączymy formularze. Prosimy o:</p>
+        <ol><li>Adres e-mail, na który mają przychodzić zgłoszenia.</li><li>Konto użytkownika w narzędziu do analityki.</li></ol>
+        <label class="done"><input type="checkbox" id="sm-done"> Wysłane</label>
+      </article>
+      <article class="ck">
+        <h3>Fakty o firmie</h3>
+        <p>Nie mieliśmy jednego dokumentu o firmie, więc fakty zbieraliśmy głównie z Waszych stron i maili. Rzuć okiem, czy niczego nie pokręciliśmy.</p>
+        <a class="btn ghost" href="#fakty">Sprawdź fakty <span data-count="fakty"></span></a>
+      </article>
+      <article class="ck">
+        <h3>Warunki handlowe</h3>
+        <p>To największy brak na stronie. Nie mamy cen ani szczegółów dostawy, więc klient nigdzie ich teraz nie znajdzie.</p>
+        <a class="btn ghost" href="#warunki">Uzupełnij warunki <span data-count="warunki"></span></a>
+      </article>
+    </div>
+
+    <h3 class="road-h">Co dalej</h3>
+    <ol class="road">
+      <li><b>Dostajemy od Was te trzy rzeczy</b><p>Dostępy, fakty i warunki handlowe.</p></li>
+      <li><b>Jeden dzień roboczy dla nas</b><p>Przenosimy stronę na Wasze konta, podpinamy formularze i wszystko testujemy.</p></li>
+      <li><b>Przełączamy domenę</b><p>Wystarczy zmienić jeden rekord DNS. Poczta działa bez zmian.</p></li>
+      <li class="end"><b>Strona jest live</b><p>Pod Waszym adresem, razem z panelem.</p></li>
+      <li><b>Obserwujemy i ulepszamy</b><p>Po starcie sprawdzamy, jak strona sobie radzi, i dalej ją rozwijamy.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="fakty" aria-labelledby="q-h">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="q-h">Czy wszystko się zgadza?</h2></div><div class="fk-head"><p>Kliknij „Tak” albo „Nie”. Jeśli coś jest inaczej, poprawimy to na stronie.</p><button class="btn" type="button" id="all-yes">Wszystko się zgadza</button></div></div>
+    <div id="fakty-lista" class="fk-grid"></div>
+  </div>
+</section>
+
+<section class="sec" id="warunki" aria-labelledby="wh-h">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="wh-h">Warunki handlowe</h2></div><p>Potrzebujemy umieścić na stronie część szczegółów o współpracy z Wami, np. jak szybko realizujecie dostawy, jakiej są wielkości, gdzie dostarczacie i może jakieś informacje o cenach albo przedziałach cenowych.</p><p>Rozumiem, że część tych informacji ciężko podać, bo są bardzo indywidualne i zależą od potrzeb klienta i odległości. Jest to jednak coś, czego szuka bardzo wiele osób, więc przynajmniej ogólnie powinniśmy o tym wspomnieć na stronie, a po szczegóły odesłać do oferty.</p><p>Daj więc znać, ile możecie i chcecie umieścić na stronie, a z resztą przekierujemy ludzi, żeby pytali o ofertę.</p></div>
+    <ul class="wl" id="warunki-lista"></ul>
+    
+  </div>
+</section>
+
+
+
+
+
+
+
+<section class="sec" id="wyslij" aria-labelledby="s-h">
+  <div class="wrap">
+    <div class="send2">
+      <div><h2 id="s-h">I to wszystko. Wyślij nam odpowiedzi</h2>
+        <p>Po kliknięciu otworzy się gotowy mail z Twoimi odpowiedziami, wystarczy go wysłać.</p>
+        <ul class="cnt"><li>Dostępy <b data-count="sm"></b></li><li>Fakty <b data-count="fakty"></b></li><li>Warunki handlowe <b data-count="warunki"></b></li></ul></div>
+      <div><label for="extra">Chcesz coś dodać? (opcjonalnie)</label>
+        <textarea id="extra" rows="4"></textarea>
+        <div class="acts"><button class="btn" type="button" id="mail">Wyślij odpowiedzi</button><button class="btn ghost" type="button" id="copy">Skopiuj jako tekst</button></div>
+        </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap"><span>Demo, dane przykładowe</span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

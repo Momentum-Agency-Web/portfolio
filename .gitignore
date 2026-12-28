@@ -1,0 +1,29 @@
+# Dependencies and build output (rebuildable)
+node_modules/
+dist/
+.astro/
+.wrangler/
+__pycache__/
+.playwright-mcp/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.secrets*
+*.pem
+*service-account*.json
+gcp-sa*.json
+
+# Machine-local
+.DS_Store
+.claude/settings.local.json
+
+# Playwright CLI working files and QA screenshots
+.playwright-cli/
+qa-screens/
+
+# Internal notes: this repo is meant to be public
+CLAUDE.md
+.claude/

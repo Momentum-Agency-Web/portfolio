@@ -1,0 +1,56 @@
+{
+ "grupy": [
+  {
+   "tytul": "Firma i zamówienia",
+   "fakty": [
+    {
+     "id": "f1",
+     "t": "Dostarczacie zamówienia w całym kraju."
+    },
+    {
+     "id": "f2",
+     "t": "Większość zamówień wysyłacie w 24 godziny."
+    },
+    {
+     "id": "f3",
+     "t": "Sklep stacjonarny jest otwarty od poniedziałku do piątku."
+    }
+   ]
+  },
+  {
+   "tytul": "Kontakt",
+   "fakty": [
+    {
+     "id": "f4",
+     "t": "Na zapytania odpowiadacie w ciągu jednego dnia roboczego."
+    },
+    {
+     "id": "f5",
+     "t": "Zgłoszenia z formularzy mają przychodzić na jeden wspólny adres."
+    },
+    {
+     "id": "k1",
+     "open": true,
+     "t": "Czy wszystkie telefony i adresy na stronie Kontakt są aktualne?"
+    }
+   ]
+  }
+ ],
+ "warunki": [
+  {
+   "id": "w1",
+   "t": "Ceny",
+   "q": "Jakie ceny możemy pokazać? Cennik, przedziały, ceny „od”?"
+  },
+  {
+   "id": "w2",
+   "t": "Czas dostawy",
+   "q": "Ile zwykle czeka się na zamówienie?"
+  },
+  {
+   "id": "w3",
+   "t": "Koszt dostawy",
+   "q": "Czy jest minimalne zamówienie i ile kosztuje dostawa?"
+  }
+ ]
+}

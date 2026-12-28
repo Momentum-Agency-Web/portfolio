@@ -1,0 +1,162 @@
+{
+ "title": "Weryfikacja przed startem",
+ "subtitle": "twojafirma.example",
+ "greeting": "Dzień dobry!",
+ "time": "ok. 10 minut",
+ "intro": "Nowa strona jest prawie gotowa. Zanim ją uruchomimy, prosimy o sprawdzenie kilku faktów i odpowiedź na kilka pytań. Odpowiedzi zapisują się same, więc można przerwać w dowolnym momencie.",
+ "closing": {
+  "id": "uwagi",
+  "title": "Uwagi",
+  "hint": "Wszystko, czego nie obejmują pytania."
+ },
+ "sections": [
+  {
+   "id": "firma",
+   "title": "Firma",
+   "short": "Firma",
+   "accent": "#003E74",
+   "icon": "key",
+   "blurb": "Kontakt, lokalizacje, zespół",
+   "items": [
+    {
+     "id": "f1",
+     "type": "verify",
+     "launch": true,
+     "title": "Dane kontaktowe",
+     "facts": [
+      "tel. 000 000 000, godz. 9.00–17.00",
+      "kontakt@twojafirma.example"
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "verify",
+     "launch": true,
+     "canDrop": true,
+     "title": "Lokalizacje",
+     "facts": [
+      "Lokalizacja 1: ul. Przykładowa 1",
+      "Lokalizacja 2: ul. Przykładowa 2"
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "people",
+     "title": "Zespół",
+     "hint": "Same imiona, bez nazwisk.",
+     "fields": [
+      {
+       "id": "name",
+       "label": "Imię"
+      },
+      {
+       "id": "role",
+       "label": "Rola"
+      },
+      {
+       "id": "bio",
+       "label": "Jedno zdanie",
+       "long": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oferta",
+   "title": "Oferta",
+   "short": "Oferta",
+   "accent": "#C23B1E",
+   "icon": "whistle",
+   "blurb": "Cennik, godziny, zapisy",
+   "items": [
+    {
+     "id": "o1",
+     "type": "verify",
+     "launch": true,
+     "title": "Cennik",
+     "facts": [
+      "Pakiet podstawowy: 000 zł",
+      "Pakiet rozszerzony: 000 zł"
+     ]
+    },
+    {
+     "id": "o2",
+     "type": "choice",
+     "launch": true,
+     "title": "Pierwsza wizyta: obowiązująca cena",
+     "hint": "Na obecnej stronie są obie wersje.",
+     "options": [
+      "Wersja A",
+      "Wersja B"
+     ],
+     "other": true
+    },
+    {
+     "id": "o3",
+     "type": "rows",
+     "title": "Które usługi zostają na nowej stronie?",
+     "options": [
+      "Tak",
+      "Nie"
+     ],
+     "rowNote": "Uwagi",
+     "rows": [
+      {
+       "id": "a",
+       "label": "Usługa 1"
+      },
+      {
+       "id": "b",
+       "label": "Usługa 2"
+      },
+      {
+       "id": "c",
+       "label": "Usługa 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "materialy",
+   "title": "Materiały",
+   "short": "Materiały",
+   "accent": "#14182B",
+   "icon": "image",
+   "blurb": "Zdjęcia, logo, dokumenty",
+   "items": [
+    {
+     "id": "m1",
+     "type": "group",
+     "launch": true,
+     "title": "Zdjęcia",
+     "hint": "Link do folderu.",
+     "fields": [
+      {
+       "id": "a",
+       "label": "Zdjęcia firmy: link"
+      },
+      {
+       "id": "b",
+       "label": "Zdjęcia produktów: link"
+      }
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "text",
+     "title": "Logo w wersji wektorowej",
+     "hint": "Link do pliku AI, EPS, PDF lub SVG."
+    },
+    {
+     "id": "m3",
+     "type": "text",
+     "optional": true,
+     "title": "Dokumenty do pobrania",
+     "hint": "Link, jeśli są nowsze niż na obecnej stronie."
+    }
+   ]
+  }
+ ]
+}

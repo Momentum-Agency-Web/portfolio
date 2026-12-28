@@ -45,7 +45,7 @@ Most of these clients are Polish, so their sites, panels and forms are too.
 
 **[Mick Jagger promotion page](https://crossfirehurricane.com/pages/mick-jagger-promotion)** (asks for your age first) · **[Campaign report](https://momentum-agency.co/reports/crossfire-mick-jagger-promo/public/)**
 
-![Crossfire Hurricane landing page](images/crossfire-page.jpg)
+![Crossfire Hurricane landing page](images/crossfire-landing-page.jpg)
 
 | | |
 |---|---|
@@ -53,7 +53,7 @@ Most of these clients are Polish, so their sites, panels and forms are too.
 
 **Campaign report**
 
-[![Campaign report](images/crossfire-report.jpg)](https://momentum-agency.co/reports/crossfire-mick-jagger-promo/public/)
+[![Campaign report](images/crossfire-campaign-report.jpg)](https://momentum-agency.co/reports/crossfire-mick-jagger-promo/public/)
 
 **Results**
 
